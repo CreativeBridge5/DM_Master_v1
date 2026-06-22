@@ -6,33 +6,23 @@ app = Flask(__name__)
 
 MAPPINGS = {
     'google': {
-        'Organization Name': '会社名',
-        'Organization Title': '役職',
-        'First Name': '氏名(名)',
-        'Last Name': '氏名(姓)',
-        'Address 1 - Street': '番地',
-        'Address 1 - City': '市区町村',
-        'Address 1 - Region': '都道府県',
-        'Address 1 - Postal Code': '郵便番号',
-        'Phone 1 - Value': '電話番号'
+        'Organization Name': '会社名', 'Organization Title': '役職',
+        'First Name': '氏名(名)', 'Last Name': '氏名(姓)',
+        'Address 1 - Street': '番地', 'Address 1 - City': '市区町村',
+        'Address 1 - Region': '都道府県', 'Address 1 - Postal Code': '郵便番号',
+        'Phone 1 - Value': '電話番号', 'E-mail 1 - Value': 'メール' # 追加
     },
     'shopify': {
-        'Default Address Company': '会社名',
-        'First Name': '氏名(名)',
-        'Last Name': '氏名(姓)',
-        'Default Address Address1': '番地',
-        'Default Address City': '市区町村',
-        'Default Address Province Code': '都道府県',
-        'Default Address Zip': '郵便番号',
-        'Default Address Phone': '電話番号'
+        'Default Address Company': '会社名', 'First Name': '氏名(名)',
+        'Last Name': '氏名(姓)', 'Default Address Address1': '番地',
+        'Default Address City': '市区町村', 'Default Address Province Code': '都道府県',
+        'Default Address Zip': '郵便番号', 'Default Address Phone': '電話番号',
+        'Email': 'メール' # 追加
     },
     'sent': {
-        '会社名': '会社名',
-        '肩書': '役職',
-        'お名前（敬称省略）': '氏名(姓)',
-        '郵便番号': '郵便番号',
-        '住所１列目': '番地',
-        '住所２列目': '市区町村'
+        '会社名': '会社名', '肩書': '役職',
+        'お名前（敬称省略）': '氏名(姓)', '郵便番号': '郵便番号',
+        '住所１列目': '番地', '住所２列目': '市区町村', '担当メール': 'メール' # 追加
     }
 }
 
